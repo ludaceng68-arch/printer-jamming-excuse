@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "I didn't jam; I was holding your deadline hostage until someone finally refilled my cyan.";
+  "I jammed at 8:57, three minutes before your meeting, because page 7 said 'final_FINAL_v9' and even I have standards.";
 const CEILING = 160;
 
 if (
